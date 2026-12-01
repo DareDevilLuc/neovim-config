@@ -21,7 +21,10 @@ vim.pack.add({
     tag = "nerd-v2-compat",
   },
   "https://github.com/windwp/nvim-ts-autotag",
-  "https://github.com/ellisonleao/gruvbox.nvim"
+  "https://github.com/ellisonleao/gruvbox.nvim",
+  { src = "https://github.com/mfussenegger/nvim-dap" },
+  { src = "https://github.com/nvim-neotest/nvim-nio" },
+  { src = "https://github.com/rcarriga/nvim-dap-ui" },
 })
 
 require("treesitter")

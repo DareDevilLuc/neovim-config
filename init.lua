@@ -2,6 +2,8 @@ vim.g.mapleader = " "
 require("vim._core.ui2").enable({})
 require("commands")
 require("pack")
+require("dap-config")
+require("dap-ui-config")
 
 -- Line numbers
 vim.opt.number = true
