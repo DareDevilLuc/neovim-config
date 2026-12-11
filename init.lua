@@ -4,6 +4,7 @@ require("commands")
 require("pack")
 require("dap-config")
 require("dap-ui-config")
+require("practice")
 
 -- Line numbers
 vim.opt.number = true
