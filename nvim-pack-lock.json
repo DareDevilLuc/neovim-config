@@ -65,6 +65,10 @@
       "rev": "0ca28b61a04fe7426cefbdd52c2647ef0e335b5f",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
+    "overleaf.nvim": {
+      "rev": "dc470e34f2686bfbe6c9cea283dac10eaa11af7d",
+      "src": "https://github.com/richwomanbtc/overleaf.nvim"
+    },
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
@@ -80,6 +84,10 @@
     "vim-fugitive": {
       "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
       "src": "https://github.com/tpope/vim-fugitive"
+    },
+    "vimtex": {
+      "rev": "6a46014652b57e62b7b40417ccd1f3214496d0c8",
+      "src": "https://github.com/lervag/vimtex"
     }
   }
 }

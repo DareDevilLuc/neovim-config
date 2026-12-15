@@ -63,6 +63,7 @@ vim.lsp.enable({
   "bashls",
   "vue_ls",
   "pylsp",
+  "texlab"
 })
 
 vim.lsp.enable('roslyn_ls')

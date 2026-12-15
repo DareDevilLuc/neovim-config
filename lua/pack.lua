@@ -25,12 +25,22 @@ vim.pack.add({
   { src = "https://github.com/mfussenegger/nvim-dap" },
   { src = "https://github.com/nvim-neotest/nvim-nio" },
   { src = "https://github.com/rcarriga/nvim-dap-ui" },
+  "https://github.com/lervag/vimtex",
+  "https://github.com/richwomanbtc/overleaf.nvim"
 })
 
 require("treesitter")
 require("telescope")
 require("lsp")
 require("gruvbox").setup()
+
+vim.g.vimtex_view_method = "general"
+
+require('overleaf').setup({
+    env_file = '/home/daredevilluc/overleafProj/.env',
+    sync_dir = '/home/daredevilluc/overleafProj/',
+    pdf_viewer = 'xdg-open',
+})
 
 require("toggleterm").setup({
   size = 15,
